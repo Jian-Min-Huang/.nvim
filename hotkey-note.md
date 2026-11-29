@@ -27,6 +27,8 @@
 | <leader> + v | split vertical |
 | <leader> + - | split horizontal |
 | <leader> + r | resize mode |
+| <leader> + hjkl | focus pane left/down/up/right |
+| <leader> + x | close pane |
 
 ## LazyVim
 
