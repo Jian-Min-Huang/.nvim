@@ -21,14 +21,6 @@
 | 指令 | 說明 |
 | --- | --- |
 | <leader> + ? | keybinds |
-| <leader> + w | workspace navigation |
-| <leader> + g | session navigator |
-| <leader> + 1..9 | switch workspace |
-| <leader> + v | split vertical |
-| <leader> + - | split horizontal |
-| <leader> + r | resize mode |
-| <leader> + hjkl | focus pane left/down/up/right |
-| <leader> + x | close pane |
 
 ## LazyVim
 
