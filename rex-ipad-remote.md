@@ -3,7 +3,7 @@
 ## 背景
 
 - Mac Studio 開著公司 VPN（Tunnelblick / OpenVPN，全流量），不能同時開 Tailscale.app。
-- iPad 的 Termius 用 Host Chaining，以 iMac27 當跳板連到 Mac Studio 跑 herdr-tui。這個現在還在用。
+- iPad 的 Termius 用 Host Chaining，以 iMac27 當跳板連到 Mac Studio。
 - Rex 一開始只能連 `https://` 網址，所以在 iMac27 用 Tailscale Serve 加 SSH 隧道中轉，每次都要手動開隧道。
 - 現在 iPad 的 Rex 可以用 `ssh://` 主機直接 SSH 進 Mac Studio，但沒有跳板欄位。所以讓 iMac27 當 Tailscale subnet router，只開放 Mac Studio 一台。
 
@@ -52,7 +52,7 @@ Mac Studio Rex
 - 在 Rex › Settings › Remote Hosts 加入 `ssh://yfr-mac-studio@192.168.0.43`。
 - iPad 會自動接受 subnet 路由，不用另外設定。
 - 在外面時，iPad 的 Tailscale App 要保持 Connected。在家可開可不開。
-- Termius 的 Mac Studio 主機用 Host Chaining 經 iMac27 跳過去，用來跑 herdr-tui。它走 iMac27 的 SSH，不靠 subnet 路由；連 Mac Studio 時和 Rex 共用 `Termius` 金鑰。
+- Termius 的 Mac Studio 主機用 Host Chaining 經 iMac27 跳過去。它走 iMac27 的 SSH，不靠 subnet 路由；連 Mac Studio 時和 Rex 共用 `Termius` 金鑰。
 
 ## 日常使用
 

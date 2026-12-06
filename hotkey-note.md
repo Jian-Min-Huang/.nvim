@@ -11,17 +11,6 @@
 | `gsu` | `git submodule update` |
 | `gsuri` | `git submodule update --recursive --init` |
 
-## PI
-
-- `pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg" | tee >(pbcopy)`
-- `commit_msg=$(pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg") && git commit -m $commit_msg`
-
-## herdr
-
-| 指令 | 說明 |
-| --- | --- |
-| <leader> + ? | keybinds |
-
 ## LazyVim
 
 | 指令 | 說明 |
