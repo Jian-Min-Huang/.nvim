@@ -3,7 +3,6 @@
 ## Installation
 
 ```bash
-brew install --cask ghostty
 brew install neovim yazi
 brew install ripgrep fd lazygit tree-sitter fzf imagemagick tig git-delta
 ```
