@@ -3,8 +3,8 @@
 ## Installation
 
 ```bash
-brew install neovim yazi
-brew install ripgrep fd lazygit tree-sitter fzf imagemagick tig git-delta
+brew install neovim yazi tig bat
+brew install ripgrep fd lazygit tree-sitter fzf imagemagick git-delta
 ```
 
 ```bash
