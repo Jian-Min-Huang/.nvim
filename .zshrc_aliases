@@ -1,12 +1,12 @@
 # AI aliases
-alias cco='claude --permission-mode auto --model opus --effort xhigh --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-audio-hooks --plugin-dir ~/GitHub/claude-github-plugins/humanlayer/skills/plugins/show-me'
-alias cco_='claude --permission-mode auto --model opus --effort xhigh --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/claude-github-plugins/humanlayer/skills/plugins/show-me'
-alias ccs='claude --permission-mode auto --model sonnet --effort max --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-audio-hooks --plugin-dir ~/GitHub/claude-github-plugins/humanlayer/skills/plugins/show-me'
-alias ccs_='claude --permission-mode auto --model sonnet --effort max --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/claude-github-plugins/humanlayer/skills/plugins/show-me'
-alias cxl='codex --approve-for-me --model gpt-6-luna -c 'model_reasoning_effort="medium"''
+alias cco='claude --permission-mode auto --model opus --effort xhigh --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-audio-hooks'
+alias cco_='claude --permission-mode auto --model opus --effort xhigh --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks'
+alias ccs='claude --permission-mode auto --model sonnet --effort max --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-audio-hooks'
+alias ccs_='claude --permission-mode auto --model sonnet --effort max --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang --plugin-dir ~/GitHub/opennet/sporty-ai-playbook/individual/vincent-huang/private-hooks'
+alias cxl='codex --approve-for-me --model gpt-6-luna -c 'model_reasoning_effort="high"''
 alias cxa='codex --approve-for-me --model gpt-6.3-astra -c 'model_reasoning_effort="xhigh"''
 alias piq='pi --model qwen4:35b-a3b-nvfp4:high'
-alias pig='pi --model openai-codex/gpt-6.3-astra:low'
+alias pid='pi --model deepseek/deepseek-flash:max'
 alias gcommit='pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg" | tee >(pbcopy)'
 alias qcommit='commit_msg=$(pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg") && git commit -m "$commit_msg"'
 
