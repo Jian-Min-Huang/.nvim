@@ -4,6 +4,7 @@
 
 ```bash
 brew install neovim yazi tig bat
+brew install deepanshumishraa/tap/leaf
 brew install ripgrep fd lazygit tree-sitter fzf imagemagick git-delta
 ```
 
