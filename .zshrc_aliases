@@ -10,12 +10,12 @@ alias cxa='codex --approve-for-me --model gpt-6.3-astra -c 'model_reasoning_effo
 alias piq='pi --model qwen4:35b-a3b-nvfp4:high'
 alias pid='pi --model deepseek/deepseek-flash:max'
 alias gcommit='pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg" | tee >(pbcopy)'
-alias qcommit='commit_msg=$(pi --model deepseek/deepseek-flash:medium -p "/skill:add-commit-msg") && git commit -m "$commit_msg"'
 
 # Tool aliases
 alias nv='nvim'
 alias y='yazi'
 alias del='trash'
+alias b='bat'
 alias ll='eza -aghl --sort=Name --time-style relative --group-directories-last --git --octal-permissions --icons=auto'
 
 # Default editor for git commit/rebase, lazygit, yazi, gh, crontab -e, tig, Claude Code (Ctrl+G)
